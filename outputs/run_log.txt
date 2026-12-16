@@ -1,0 +1,24 @@
+[QA] plants without province: 0 of 62
+Plants: 62 | Capacity: 21,455 MW
+Capacity-weighted centre: 29.979N, 70.567E
+Clark-Evans R = 0.496, z = -7.60  (R<1 clustered)
+group                Hydro  Thermal  Wind/Solar  Total MW  Share %
+exposure                                                          
+Very high (<2 km)   4478.0      0.0         0.0    4478.0     20.9
+High (2-5 km)       1781.0    361.0         0.0    2142.0     10.0
+Moderate (5-15 km)  1404.0   2144.0       498.0    4046.0     18.9
+Low (>15 km)         326.6   9776.0       686.4   10789.0     50.3
+primary_fuel          Total MW
+province                      
+Punjab                  8779.4
+Sindh                   5094.0
+Khyber Pakhtunkhwa      3777.6
+Balochistan             2642.0
+Azad Jammu & Kashmir    1147.0
+Gilgit-Baltistan          14.0
+Islamabad CT               1.0
+Thermal capacity within 5 km of a major river: 361 MW across 3 plants
+                                 name primary_fuel  capacity_mw province nearest_river  dist_river_km      exposure  commissioning_year
+                               Lakhra         Coal        150.0    Sindh         Indus           4.81 High (2-5 km)              1995.0
+                                Guddu          Gas        110.0    Sindh         Indus           2.93 High (2-5 km)                 NaN
+Walter Power Interenational Naudero-I          Gas        101.0    Sindh         Indus           4.59 High (2-5 km)                 NaN

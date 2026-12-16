@@ -1,0 +1,5 @@
+exposure,Hydro,Thermal,Wind/Solar,Total MW,Share %
+Very high (<2 km),4478.0,0.0,0.0,4478.0,20.9
+High (2-5 km),1781.0,361.0,0.0,2142.0,10.0
+Moderate (5-15 km),1404.0,2144.0,498.0,4046.0,18.9
+Low (>15 km),326.6,9776.0,686.4,10789.0,50.3

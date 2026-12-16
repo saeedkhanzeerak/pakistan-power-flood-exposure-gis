@@ -1,0 +1,63 @@
+name,primary_fuel,capacity_mw,province,nearest_river,dist_river_km,exposure,commissioning_year
+Mangla,Hydro,1000.0,Azad Jammu & Kashmir,Jhelum,0.3,Very high (<2 km),
+Tarbela,Hydro,3478.0,Khyber Pakhtunkhwa,Indus,1.5,Very high (<2 km),
+Ghazi Barotha,Hydro,1450.0,Punjab,Indus,2.05,High (2-5 km),2003.0
+Chashma,Hydro,184.0,Punjab,Indus,2.24,High (2-5 km),2001.0
+Patrind,Hydro,147.0,Azad Jammu & Kashmir,Jhelum,2.45,High (2-5 km),2017.0
+Guddu,Gas,110.0,Sindh,Indus,2.93,High (2-5 km),
+Walter Power Interenational Naudero-I,Gas,101.0,Sindh,Indus,4.59,High (2-5 km),
+Lakhra,Coal,150.0,Sindh,Indus,4.81,High (2-5 km),1995.0
+Maple Leaf power station,Coal,40.0,Punjab,Indus,6.38,Moderate (5-15 km),2017.0
+Shadiwal,Hydro,14.0,Punjab,Ravi,8.53,Moderate (5-15 km),
+Rasul,Hydro,22.0,Punjab,Jhelum,9.4,Moderate (5-15 km),
+Fauji KabirWala Khanela,Gas,157.0,Punjab,Ravi,10.59,Moderate (5-15 km),1999.0
+Nishat Power Limited,Oil,200.0,Punjab,Ravi,10.83,Moderate (5-15 km),2010.0
+Nishat Chunian Limited,Oil,200.0,Punjab,Ravi,10.83,Moderate (5-15 km),2010.0
+Chasnupp,Nuclear,1330.0,Punjab,Indus,11.62,Moderate (5-15 km),
+Engro Energy Ltd. Karachi,Gas,217.0,Sindh,Indus,13.21,Moderate (5-15 km),2010.0
+Kot Addu Power Company ltd.,Hydro,1368.0,Punjab,Indus,13.69,Moderate (5-15 km),
+QeA} Jinnah,Solar,98.0,Punjab,Sutlej,14.56,Moderate (5-15 km),
+Quaid-e-Azam,Solar,400.0,Punjab,Sutlej,14.92,Moderate (5-15 km),2015.0
+Japan Power Company Lahore,Oil,120.0,Punjab,Ravi,15.87,Low (>15 km),2000.0
+Muzaffargarh Sugar Mill,Coal,120.0,Punjab,Indus,16.51,Low (>15 km),2017.0
+Kohinoor Energy Limited,Oil,131.0,Punjab,Ravi,16.57,Low (>15 km),1997.0
+Pak Gen (Pvt) Limited,Oil,365.0,Punjab,Indus,17.29,Low (>15 km),1998.0
+AES Lalpir Ltd. Mahmood Kot Muzaffargarh,Oil,362.0,Punjab,Indus,17.29,Low (>15 km),1997.0
+Sahiwal,Coal,1320.0,Punjab,Ravi,18.08,Low (>15 km),2017.0
+Southern Electric Power Company,Oil,135.0,Punjab,Ravi,18.4,Low (>15 km),1999.0
+Piranghaib  Multan,Oil,192.0,Punjab,Chenab,18.52,Low (>15 km),
+Yunus Wind Farm,Wind,50.0,Sindh,Indus,19.19,Low (>15 km),2015.0
+QeA} Zorlu,Solar,117.4,Punjab,Sutlej,19.39,Low (>15 km),
+Jhimpir,Wind,106.0,Sindh,Indus,19.49,Low (>15 km),
+Atlas Power Sheikhupura,Gas,225.0,Punjab,Ravi,19.8,Low (>15 km),2009.0
+Three Gorges First Wind Farm,Wind,100.0,Sindh,Indus,24.44,Low (>15 km),2014.0
+Liberty Power Project,Gas,232.0,Sindh,Indus,24.78,Low (>15 km),2001.0
+Metro Wind Farm,Wind,50.0,Sindh,Indus,28.75,Low (>15 km),2016.0
+Chichoki,Hydro,13.0,Punjab,Ravi,29.57,Low (>15 km),
+Foundation Power Company (Daharki),Gas,185.0,Sindh,Indus,30.49,Low (>15 km),2011.0
+Daral Khwar,Hydro,36.6,Khyber Pakhtunkhwa,Indus,36.94,Low (>15 km),2016.0
+Saba Power Company Sheikhupura,Oil,114.0,Punjab,Ravi,38.43,Low (>15 km),1999.0
+Adhi Kot,Solar,12.0,Punjab,Jhelum,40.67,Low (>15 km),
+Foundation Wind Energy Farm,Wind,100.0,Sindh,Indus,41.82,Low (>15 km),2016.0
+Faisalabad Sitara Chemical power plant,Coal,40.0,Punjab,Ravi,42.55,Low (>15 km),2016.0
+Pakistan Parliament,Solar,1.0,Islamabad CT,Jhelum,44.02,Low (>15 km),2016.0
+Dawood Wind Power project,Wind,50.0,Sindh,Indus,45.67,Low (>15 km),2016.0
+Tenaga Generasi,Wind,50.0,Sindh,Indus,46.98,Low (>15 km),2017.0
+Din Garh,Solar,50.0,Punjab,Sutlej,49.48,Low (>15 km),
+Naltar V,Hydro,14.0,Gilgit-Baltistan,Indus,55.61,Low (>15 km),
+Fauji Fertilizer Power Plant,Coal,118.0,Sindh,Indus,59.45,Low (>15 km),2017.0
+Port Qasim EPC power station,Coal,1320.0,Sindh,Indus,62.65,Low (>15 km),2018.0
+Bin Qasim,Oil,1260.0,Sindh,Indus,63.54,Low (>15 km),
+Dargai,Hydro,20.0,Khyber Pakhtunkhwa,Indus,71.61,Low (>15 km),
+Warsak,Hydro,243.0,Khyber Pakhtunkhwa,Indus,76.81,Low (>15 km),
+Korangi (thermal),Gas,316.0,Sindh,Indus,82.15,Low (>15 km),
+Gul Ahmed Energy Ltd. (GAEL),Oil,136.0,Sindh,Indus,85.87,Low (>15 km),1997.0
+Korangi (gas turbine),Gas,80.0,Sindh,Indus,85.93,Low (>15 km),
+Uch-II Power Project,Gas,404.0,Balochistan,Indus,98.52,Low (>15 km),2014.0
+Uch Power Limited,Gas,586.0,Balochistan,Indus,98.52,Low (>15 km),2000.0
+SITE,Gas,100.0,Sindh,Indus,102.68,Low (>15 km),2009.0
+Tapal Energy Limited Karachi,Oil,126.0,Sindh,Indus,114.38,Low (>15 km),1977.0
+Kanupp,Nuclear,137.0,Sindh,Indus,115.5,Low (>15 km),1971.0
+Hub Power Project,Oil,1292.0,Balochistan,Indus,126.89,Low (>15 km),1977.0
+Hub Power Project- Narowal,Oil,220.0,Balochistan,Indus,126.89,Low (>15 km),2011.0
+Habibullah Coastal Power ltd. Lahore,Gas,140.0,Balochistan,Indus,316.33,Low (>15 km),1999.0
